@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulario Cantón y Provincia</title>
+    <link rel="stylesheet" href="../css/estilosFormulario.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Formulario Cantón y Provincia</h1>
+
+        <form id="locForm" class="form">
+            <label for="canton">Cantón</label>
+            <input id="canton" name="canton" type="text" placeholder="Ej: Cayambe" required>
+
+            <label for="provincia">Provincia</label>
+            <input id="provincia" name="provincia" type="text" placeholder="Ej: Pichincha" required>
+
+            <button type="submit" class="btn">Agregar</button>
+        </form>
+
+        <section class="table-wrap">
+            <h2>Listado</h2>
+            <table id="locationsTable">
+                <thead>
+                    <tr>
+                        <th>Cantón</th>
+                        <th>Provincia</th>
+                    </tr>
+                </thead>
+                <tbody id="locationsBody">
+                    <!-- Filas agregadas dinámicamente -->
+                </tbody>
+            </table>
+        </section>
+
+        <nav class="links">
+            <a href="page2.html">Página 2</a>
+            <a href="page3.html">Página 3</a>
+        </nav>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

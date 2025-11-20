@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Segoe UI, Roboto, Arial, sans-serif;
+    background: #f6f8fa;
+    color: #111;
+    margin: 0;
+    padding: 20px
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, .06)
+}
+
+h1 {
+    margin-top: 0
+}
+
+.form {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 12px;
+    align-items: end
+}
+
+.form label {
+    display: block;
+    font-size: 20px;
+    color: #6b7280;
+
+}
+
+.form input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #e6e9ef;
+    border-radius: 6px
+}
+
+.btn {
+    background: #2b8aef;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.btn:hover {
+    opacity: .95
+}
+
+.table {
+    margin-top: 20px
+}
+
+table#locationsTable {
+    width: 100%;
+    border-collapse: collapse
+}
+
+table#locationsTable thead th {
+    background: #f3f6fb;
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #e6e9ef
+}
+
+table#locationsTable tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #f1f3f6
+}
+
+.links {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px
+}
+
+.links a {
+    color: #2b8aef;
+    text-decoration: none
+}
+
+@media (max-width:640px) {
+    .form {
+        grid-template-columns: 1fr;
+    }
+}
